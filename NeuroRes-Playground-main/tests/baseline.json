@@ -1,0 +1,8 @@
+{
+    "description": "Reference values from PyTorch ESN with seed=1234, N=1000, sr=0.95, a=0.9, p=0.1, ei=0.5, W_in_bound=0.05, W_in_bias=0.1, t_train=2000",
+    "nrmse": 0.1338194796,
+    "y_out_mean": 0.3914009235,
+    "y_out_std": 0.1156238974,
+    "xs_final_norm": 3.6350033163,
+    "tolerance": 1e-6
+}
